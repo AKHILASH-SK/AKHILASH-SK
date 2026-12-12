@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="830" height="96" viewBox="0 0 830 96" role="img" aria-label="Key numbers"><defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5aa2ff"/><stop offset="1" stop-color="#5fe0cf"/></linearGradient>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#081a40"/><stop offset="1" stop-color="#061330"/></linearGradient>
+<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#1b3158"/></pattern>
+</defs><g transform="translate(0.0 0)">
+<rect width="156.4" height="96" rx="14" fill="#0b1d40" stroke="#1d3359"/>
+<rect x="18" y="0" width="30" height="3" rx="1.5" fill="url(#g)"/>
+<text x="18" y="46" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="url(#g)">8.87</text>
+<text x="18" y="70" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.5" fill="#8da2c8">CGPA · B.Tech AI &amp; DS</text></g><g transform="translate(168.4 0)">
+<rect width="156.4" height="96" rx="14" fill="#0b1d40" stroke="#1d3359"/>
+<rect x="18" y="0" width="30" height="3" rx="1.5" fill="url(#g)"/>
+<text x="18" y="46" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="url(#g)">50+</text>
+<text x="18" y="70" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.5" fill="#8da2c8">LeetCode problems</text></g><g transform="translate(336.8 0)">
+<rect width="156.4" height="96" rx="14" fill="#0b1d40" stroke="#1d3359"/>
+<rect x="18" y="0" width="30" height="3" rx="1.5" fill="url(#g)"/>
+<text x="18" y="46" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="url(#g)">7</text>
+<text x="18" y="70" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.5" fill="#8da2c8">hackathon results</text></g><g transform="translate(505.2 0)">
+<rect width="156.4" height="96" rx="14" fill="#0b1d40" stroke="#1d3359"/>
+<rect x="18" y="0" width="30" height="3" rx="1.5" fill="url(#g)"/>
+<text x="18" y="46" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="url(#g)">94%</text>
+<text x="18" y="70" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.5" fill="#8da2c8">SQL-agent accuracy</text></g><g transform="translate(673.6 0)">
+<rect width="156.4" height="96" rx="14" fill="#0b1d40" stroke="#1d3359"/>
+<rect x="18" y="0" width="30" height="3" rx="1.5" fill="url(#g)"/>
+<text x="18" y="46" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="url(#g)">97.9%</text>
+<text x="18" y="70" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.5" fill="#8da2c8">phishing pages caught</text></g></svg>
