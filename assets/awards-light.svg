@@ -1,25 +1,45 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="830" height="257" viewBox="0 0 830 257" role="img" aria-label="Hackathon awards: 1st Techno Kreaction 3.0, 2nd Hackering 2.0, 3rd Dev Spark, Top 10 of 750 at THREX"><title>Hackathon awards: 1st Techno Kreaction 3.0, 2nd Hackering 2.0, 3rd Dev Spark, Top 10 of 750 at THREX</title><style>.row{opacity:0;animation:in .7s ease-out forwards}@keyframes in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}</style><g class="row" style="animation-delay:0.00s">
-<rect x=".5" y="0.5" width="829" height="58" rx="12" fill="#f6f8fa" stroke="#d1d9e0"/>
-<circle cx="40" cy="29" r="20" fill="#bf8700" fill-opacity=".14" stroke="#bf8700" stroke-width="1.5"/>
-<text x="40" y="35" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#bf8700">1<tspan font-size="9" dy="-5">st</tspan></text>
-<text x="78" y="26" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="600" fill="#1f2328">Techno Kreaction 3.0 Hackathon</text>
-<text x="78" y="45" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#59636e">PPG College</text>
-<text x="806" y="34" text-anchor="end" font-family="'SFMono-Regular', ui-monospace, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#818b98">2025</text></g><g class="row" style="animation-delay:0.15s">
-<rect x=".5" y="66.5" width="829" height="58" rx="12" fill="#f6f8fa" stroke="#d1d9e0"/>
-<circle cx="40" cy="95" r="20" fill="#6e7781" fill-opacity=".14" stroke="#6e7781" stroke-width="1.5"/>
-<text x="40" y="101" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#6e7781">2<tspan font-size="9" dy="-5">nd</tspan></text>
-<text x="78" y="92" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="600" fill="#1f2328">Hackering 2.0 Hackathon</text>
-<text x="78" y="111" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#59636e">RV Institute of Technology and Management</text>
-<text x="806" y="100" text-anchor="end" font-family="'SFMono-Regular', ui-monospace, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#818b98">2026</text></g><g class="row" style="animation-delay:0.30s">
-<rect x=".5" y="132.5" width="829" height="58" rx="12" fill="#f6f8fa" stroke="#d1d9e0"/>
-<circle cx="40" cy="161" r="20" fill="#a0572a" fill-opacity=".14" stroke="#a0572a" stroke-width="1.5"/>
-<text x="40" y="167" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#a0572a">3<tspan font-size="9" dy="-5">rd</tspan></text>
-<text x="78" y="158" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="600" fill="#1f2328">Dev Spark Hackathon</text>
-<text x="78" y="177" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#59636e">KPR Institute of Engineering and Technology</text>
-<text x="806" y="166" text-anchor="end" font-family="'SFMono-Regular', ui-monospace, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#818b98">2025</text></g><g class="row" style="animation-delay:0.45s">
-<rect x=".5" y="198.5" width="829" height="58" rx="12" fill="#f6f8fa" stroke="#d1d9e0"/>
-<circle cx="40" cy="227" r="20" fill="#0f766e" fill-opacity=".14" stroke="#0f766e" stroke-width="1.5"/>
-<text x="40" y="233" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#0f766e">10<tspan font-size="9" dy="-5"></tspan></text>
-<text x="78" y="224" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="600" fill="#1f2328">THREX Hackathon · Top 10 of 750</text>
-<text x="78" y="243" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#59636e">SRM University</text>
-<text x="806" y="232" text-anchor="end" font-family="'SFMono-Regular', ui-monospace, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#818b98">2026</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="830" height="157" viewBox="0 0 830 157" role="img" aria-label="Hackathon awards: 1st Techno Kreaction 3.0, 2nd Hackering 2.0, 3rd Dev Spark, Top 10 of 750 at THREX"><title>Hackathon awards: 1st Techno Kreaction 3.0, 2nd Hackering 2.0, 3rd Dev Spark, Top 10 of 750 at THREX</title><style>.shine{animation:shine 7s ease-in-out infinite}@keyframes shine{0%{transform:translateX(-90px) skewX(-20deg)}22%,100%{transform:translateX(288px) skewX(-20deg)}}.sh0{animation-delay:0.0s}.sh1{animation-delay:1.4s}.sh2{animation-delay:2.8s}.sh3{animation-delay:4.199999999999999s}</style><g transform="translate(0.0 0)">
+<clipPath id="tc0"><rect width="198.5" height="156" rx="14"/></clipPath>
+<rect x=".5" y=".5" width="197.5" height="155" rx="14" fill="#ffffff" stroke="#d1d9e0"/>
+<circle cx="38" cy="40" r="22" fill="#bf8700" fill-opacity=".14" stroke="#bf8700" stroke-width="1.6"/>
+<text x="38" y="46" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="800" fill="#bf8700">1<tspan font-size="9" dy="-6">st</tspan></text>
+<text x="70" y="36" font-family="'SFMono-Regular', ui-monospace, Consolas, 'Liberation Mono', monospace" font-size="9.5" letter-spacing=".4" fill="#bf8700">1ST PLACE</text>
+<text x="70" y="51" font-family="'SFMono-Regular', ui-monospace, Consolas, 'Liberation Mono', monospace" font-size="10" fill="#818b98">2025</text>
+<text x="18" y="92" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#1f2328">Techno Kreaction</text>
+<text x="18" y="110" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#1f2328">3.0 Hackathon</text>
+<text x="18" y="132" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#59636e">PPG College</text>
+<text x="18" y="146" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#59636e"></text>
+<g clip-path="url(#tc0)"><rect class="shine sh0" x="0" y="-10" width="46" height="180" fill="#1f2328" fill-opacity=".07"/></g></g><g transform="translate(210.5 0)">
+<clipPath id="tc1"><rect width="198.5" height="156" rx="14"/></clipPath>
+<rect x=".5" y=".5" width="197.5" height="155" rx="14" fill="#ffffff" stroke="#d1d9e0"/>
+<circle cx="38" cy="40" r="22" fill="#6e7781" fill-opacity=".14" stroke="#6e7781" stroke-width="1.6"/>
+<text x="38" y="46" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="800" fill="#6e7781">2<tspan font-size="9" dy="-6">nd</tspan></text>
+<text x="70" y="36" font-family="'SFMono-Regular', ui-monospace, Consolas, 'Liberation Mono', monospace" font-size="9.5" letter-spacing=".4" fill="#6e7781">2ND PLACE</text>
+<text x="70" y="51" font-family="'SFMono-Regular', ui-monospace, Consolas, 'Liberation Mono', monospace" font-size="10" fill="#818b98">2026</text>
+<text x="18" y="92" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#1f2328">Hackering 2.0</text>
+<text x="18" y="110" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#1f2328">Hackathon</text>
+<text x="18" y="132" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#59636e">RV Institute of Technology</text>
+<text x="18" y="146" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#59636e">and Management</text>
+<g clip-path="url(#tc1)"><rect class="shine sh1" x="0" y="-10" width="46" height="180" fill="#1f2328" fill-opacity=".07"/></g></g><g transform="translate(421.0 0)">
+<clipPath id="tc2"><rect width="198.5" height="156" rx="14"/></clipPath>
+<rect x=".5" y=".5" width="197.5" height="155" rx="14" fill="#ffffff" stroke="#d1d9e0"/>
+<circle cx="38" cy="40" r="22" fill="#a0572a" fill-opacity=".14" stroke="#a0572a" stroke-width="1.6"/>
+<text x="38" y="46" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="800" fill="#a0572a">3<tspan font-size="9" dy="-6">rd</tspan></text>
+<text x="70" y="36" font-family="'SFMono-Regular', ui-monospace, Consolas, 'Liberation Mono', monospace" font-size="9.5" letter-spacing=".4" fill="#a0572a">3RD PLACE</text>
+<text x="70" y="51" font-family="'SFMono-Regular', ui-monospace, Consolas, 'Liberation Mono', monospace" font-size="10" fill="#818b98">2025</text>
+<text x="18" y="92" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#1f2328">Dev Spark</text>
+<text x="18" y="110" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#1f2328">Hackathon</text>
+<text x="18" y="132" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#59636e">KPR Institute of</text>
+<text x="18" y="146" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#59636e">Engineering and Technology</text>
+<g clip-path="url(#tc2)"><rect class="shine sh2" x="0" y="-10" width="46" height="180" fill="#1f2328" fill-opacity=".07"/></g></g><g transform="translate(631.5 0)">
+<clipPath id="tc3"><rect width="198.5" height="156" rx="14"/></clipPath>
+<rect x=".5" y=".5" width="197.5" height="155" rx="14" fill="#ffffff" stroke="#d1d9e0"/>
+<circle cx="38" cy="40" r="22" fill="#0b7f72" fill-opacity=".14" stroke="#0b7f72" stroke-width="1.6"/>
+<text x="38" y="46" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="800" fill="#0b7f72">10<tspan font-size="9" dy="-6"></tspan></text>
+<text x="70" y="36" font-family="'SFMono-Regular', ui-monospace, Consolas, 'Liberation Mono', monospace" font-size="9.5" letter-spacing=".4" fill="#0b7f72">TOP 10 OF 750</text>
+<text x="70" y="51" font-family="'SFMono-Regular', ui-monospace, Consolas, 'Liberation Mono', monospace" font-size="10" fill="#818b98">2026</text>
+<text x="18" y="92" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#1f2328">THREX</text>
+<text x="18" y="110" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#1f2328">Hackathon</text>
+<text x="18" y="132" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#59636e">SRM University</text>
+<text x="18" y="146" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#59636e"></text>
+<g clip-path="url(#tc3)"><rect class="shine sh3" x="0" y="-10" width="46" height="180" fill="#1f2328" fill-opacity=".07"/></g></g></svg>
